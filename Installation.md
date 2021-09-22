@@ -1,0 +1,5 @@
+- Download [BepInEx](https://github.com/BepInEx/BepInEx/releases) for your platform (windows64 or linux) (UCH is a x64 program)
+- Download [UltimateBuilder](https://github.com/notfood/UCH-UltimateOutfit/releases)
+- Put all the contents **inside** the zip files into your `Ultimate Chicken Horse` folder found via `Steam -> Manage -> Browse Local Files`.
+- Drop skins under `BepInEx/textures` or drop outfits under `BepInEx/outfits`
+- Run game! (Linux users need an additional step, follow instructions in BepInEx)
