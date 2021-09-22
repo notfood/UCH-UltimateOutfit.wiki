@@ -1,0 +1,275 @@
+# Overrides
+Create a folder with the name that matches any of the Outfit list below, it needs `metadata.svg` to understand how to replace the outfit. Copy and rename `metadata_template.svg` to `metadata.svg`, paste your sprite atlas as `override.png`, then open it with any svg editor (Inkscape recommended). With the Object sidebar panel open, move the boxes to cover the sprite frames and save. Outfits are replaced on main menu load.
+
+## Outfits
+
+- headphones_ (teal)
+- headphones_ (orange)
+- headphones_ (purple)
+- boots_ (yellow)
+- boots_ (blue)
+- boots_ (teal)
+- headphones_ (yellow)
+- headphones_ (white)
+- headphones_ (blue)
+- boots_ (black)
+- boots_ (red)
+- boots_ (orange)
+- wingsuit_(purple)
+- wingsuit_(red)
+- wingsuit_(teal)
+- wingsuit_(white)
+- wingsuit_(yellow)
+- wingsuit_(blue)
+- wingsuit_(orange)
+- Skunk
+- Skunk (Red)
+- Skunk (Pink)
+- Skunk (Brown)
+- Skunk (Blue)
+- Zombie_
+- JaneFonda_Body
+- JaneFonda_Head
+- JaneFonda_Body (Yellow)
+- JaneFonda_Body (B&W)
+- JaneFonda_Body (Green)
+- JaneFonda_Body (Purple)
+- JaneFonda_Body (Blue)
+- JaneFonda_Head (Yellow)
+- JaneFonda_Head (B&W)
+- JaneFonda_Head (Green)
+- JaneFonda_Head (Orange)
+- JaneFonda_Head (Blue)
+- Oxpecker
+- Oxpecker (Green)
+- Oxpecker (Blue)
+- Oxpecker (Yellow)
+- Oxpecker (Black)
+- Oxpecker (Purple)
+- Mamooth
+- Mamooth (Pink)
+- Mamooth (Blue)
+- Mamooth (Green)
+- Mamooth (Purple)
+- Zombie_
+- PartyHat (Purple)
+- PartyHat (Teal)
+- PartyHat (Orange)
+- PartyHat (Grey)
+- Sash (Purple)
+- Sash (Green)
+- Sash (Red)
+- PartyHat (Blue)
+- PartyHat (Green)
+- Sash (Black)
+- Sash (Blue)
+- Sash (Yellow)
+- Sunglasses (Blue)
+- Sunglasses (Orange)
+- Sunglasses (Pink)
+- Sunglasses (Black)
+- Zombie_
+- Ram
+- Ram (Black)
+- Ram (Green)
+- Ram (Purple)
+- Ram (Yellow)
+- Hat (Grey)
+- Hat (White)
+- Hat (Green)
+- BowTie (Red)
+- BowTie (LightBlue)
+- BowTie (Yellow)
+- BowTie (Green)
+- Hat (Red)
+- Hat (Purple)
+- Hat (Yellow)
+- BowTie (Purple)
+- BowTie (White)
+- BowTie (Black)
+- zebra (normal)
+- zebra (green)
+- zebra (blue)
+- zebra (NeonPink)
+- zebra (orange)
+- Zombie_
+- Raceday_Original
+- Raceday_01_Blue
+- Raceday_02_Green
+- Raceday_03_Purple
+- Raceday_04_Red
+- Raceday_05_Pink
+- Raceday_06_Yellow
+- skateBoard
+- skateBoard (Green)
+- skateBoard (Blue)
+- skateBoard (Pink)
+- Cobra
+- Cobra (Red)
+- Cobra (Teal)
+- Cobra (Pink)
+- Cobra (White)
+- Cobra (Gold)
+- Scarf
+- Scarf (Yellow)
+- Scarf (White)
+- Scarf (BlueE)
+- Scarf (Red)
+- Hoverboard
+- Hoverboard (Blue)
+- Hoverboard (Yellow)
+- Hoverboard (Teal)
+- Cap
+- Cap (Green)
+- Cap (Blue)
+- Cap (Black)
+- Cap (Pink)
+- Cap (Yello)
+- Zombie_
+- Triceratops_Original
+- Triceratops_01_Blue
+- Triceratops_02_Pink
+- Triceratops_03_Grey
+- Boots_Original
+- Boots_01_Black
+- Boots_02_White
+- Boots_03_Teal
+- Boots_04_Red
+- Floater_Original_Yellow
+- Floater_01_Green
+- Floater_02_Blue
+- Floater_03_Pink
+- Floater_04_Purple
+- Balloon_Original
+- Balloon_01_Red
+- Balloon_02_Blue
+- Balloon_03_Yellow
+- Balloon_04_Purple
+- Balloon_05_White
+- Zombie_
+- Letterman
+- Letterman (Green)
+- Letterman (Black)
+- Letterman (Blue)
+- Letterman (Purple)
+- Letterman (Yellow)
+- ChefHat
+- ChefHat (1)
+- ChefHat (2)
+- ChefHat (3)
+- ChefHat (4)
+- ChefHat (5)
+- Backpack
+- Backpack (1)
+- Backpack (2)
+- Backpack (3)
+- Backpack (4)
+- Backpack (5)
+- Robot_Monkey
+- Robot_Monkey (Gold)
+- Robot_Monkey (Copper)
+- Zombie_
+- cape
+- cape (purple)
+- cape (yellow)
+- goggles
+- goggles (grey)
+- goggles (purple)
+- cape (green)
+- cape (blue)
+- cape (white)
+- goggles (black)
+- goggles (pink)
+- goggles (green)
+- hawaiianShirt
+- hawaiianShirt (grey)
+- hawaiianShirt (Yellow)
+- hawaiianShirt (blue)
+- hawaiianShirt (red)
+- Axolotl
+- Axolotl (Black)
+- Axolotl (Green)
+- Axolotl (Orange)
+- Axolotl (Pink)
+- Axolotl (Purple)
+- Zombie_
+- Mohawk (Purple)
+- Mohawk (Green)
+- Mohawk (Blue)
+- Overalls (Blue)
+- Overalls (Red)
+- Overalls (Yellow)
+- Mohawk (Yellow)
+- Mohawk (Black)
+- Mohawk (Organe)
+- Overalls (Black)
+- Overalls (White)
+- Overalls (Purple)
+- Football_Helmet
+- Football_Helmet (Red)
+- Football_Helmet (Black)
+- Football_Helmet (Pink)
+- Football_Helmet (Blue)
+- Football_Helmet (Orange)
+- Football_Helmet (Purple)
+- Football_Helmet (Yellow)
+- Arara
+- Arara (Green)
+- Arara (Red)
+- Arara (Yellow)
+- Arara (Light Blue)
+- Zombie
+- Tie (purpe)
+- Tie (Orange)
+- Tie (Black)
+- Crown (Original)
+- Crown (Gold)
+- Crown (Silver)
+- Tie (Green)
+- Tie (Red)
+- Tie (Blue)
+- Crown (Green)
+- Crown (Blue)
+- Crown (Purple)
+- Hoodie (red)
+- Hoodie (Turquoise)
+- Hoodie (Dark Blue)
+- Hoodie (Black)
+- Hoodie (Yellow)
+- Hoodie (Green)
+- Hoodie (Silver)
+- RedPanda
+- RedPanda (Yellow)
+- RedPanda (Blue)
+- RedPanda (Pink)
+- RedPanda (Green)
+- Zombie_
+- prop_
+- prop_ (inverse)
+- prop_ (Alternate)
+- prop_ (white)
+- prop_ (black)
+- Tutu_
+- Tutu_ (blue)
+- Tutu_ (yellow)
+- prop_ (green)
+- Tutu_ (red)
+- Tutu_ (green)
+- Tutu_ (white)
+- Umbrella_
+- Umbrella_ (red)
+- Umbrella_ (green)
+- Umbrella_ (blue)
+- Real
+- RealChair
+- Real (PurpleBunny)
+- RealChair (PurpleBunny)
+- Real (BrownBunny)
+- RealChair (BrownBunny)
+- Real (Yellow)
+- RealChair (YelloBunny)
+- Real (GreenBunny) (1)
+- RealChair (GreenBunny) (1)
+- Real (BlueBunny) (2)
+- RealChair (BlueBunny) (2)
+- Zombie_
